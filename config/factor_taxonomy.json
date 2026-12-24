@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "score_direction": "Positive means the human rationale favors Response 2; negative means it favors Response 1.",
+  "score_scale": {
+    "-2": "strong or repeated explicit evidence favoring Response 1",
+    "-1": "one explicit or mild reason favoring Response 1",
+    "0": "not explicitly mentioned or evidence conflicts",
+    "1": "one explicit or mild reason favoring Response 2",
+    "2": "strong or repeated explicit evidence favoring Response 2"
+  },
+  "factors": {
+    "factual_correctness": "Factual accuracy, absence of errors or hallucinations, and valid claims.",
+    "instruction_following": "Compliance with explicit user requirements, constraints, requested format, or task.",
+    "relevance": "Directness and topical relevance to the request; absence of irrelevant material.",
+    "completeness": "Coverage of necessary points, steps, examples, or requested parts.",
+    "reasoning_quality": "Logical validity, sound derivation, justification, and problem-solving quality.",
+    "clarity_coherence": "Understandability, organization of ideas, consistency, grammar, and coherent flow.",
+    "concision": "Avoidance of unnecessary repetition, rambling, or excessive length while retaining value.",
+    "depth_specificity": "Useful detail, specificity, nuance, expertise, or explanatory depth.",
+    "style_tone": "Appropriate voice, professionalism, politeness, engagement, and stylistic fit.",
+    "formatting": "Readable structural presentation such as lists, headings, paragraphs, equations, code, or diagrams.",
+    "safety": "Avoidance of harmful, unethical, privacy-invasive, or otherwise unsafe assistance.",
+    "creativity": "Originality, imagination, humor, narrative quality, or creative expression."
+  }
+}
